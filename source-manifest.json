@@ -1,0 +1,631 @@
+{
+  "repository": "OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law",
+  "commit": "b16665157ce3b27a770b2a8c2a08e7b69946c0f3",
+  "tree": "5569bb683071a727b893349c81c3b611db7fe3f8",
+  "files": [
+    {
+      "path": "LETTER_FROM_MAX.md",
+      "sha": "e06e2535ef8c9e0c4add078f7024fbe426f7986d",
+      "size": 12410,
+      "mode": "100644"
+    },
+    {
+      "path": "LITERATURE_CHECK.md",
+      "sha": "7f0a9c387592cb15a4fbcdff75e59eb3d966f6b4",
+      "size": 793,
+      "mode": "100644"
+    },
+    {
+      "path": "NUTRITION_FACTS.json",
+      "sha": "4f4bd09723aa3b128428fa747a806d11b9e05556",
+      "size": 6819,
+      "mode": "100644"
+    },
+    {
+      "path": "NUTRITION_FACTS.md",
+      "sha": "482f8a55625568725112957d4ceb540f42e57c7c",
+      "size": 12234,
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "sha": "f7bd7ec23909019c3889d0ff06dda47f423537d0",
+      "size": 10914,
+      "mode": "100644"
+    },
+    {
+      "path": "STANDOUTS.md",
+      "sha": "b0b5cd5a99d35b43d28fbd1310669a88b85b8a08",
+      "size": 10309,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_01.csv",
+      "sha": "1c92e52d14e1c8a51777e5c7433080a56edebdaf",
+      "size": 479593,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_02.csv",
+      "sha": "36f92ddc11ba48fb01e0cc68d4ec9ba35cb4c357",
+      "size": 479818,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_03.csv",
+      "sha": "9049ba0338657bcd681fab9542f61ba218912afb",
+      "size": 479644,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_04.csv",
+      "sha": "3e5d20f6b51261f3134361c5c1ef521db139e89b",
+      "size": 479838,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_05.csv",
+      "sha": "959f467f6b0c233729c21f270e936c808f95b004",
+      "size": 479849,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_06.csv",
+      "sha": "573c04ba34966c1c2b5b4c130fd8034bb5df2952",
+      "size": 479744,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_07.csv",
+      "sha": "2c209246f8dbe9697a90a59a9840dcbd9a66e58f",
+      "size": 479686,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_08.csv",
+      "sha": "c96a0c2f2bdd1dc8c5ebbd71811344bc780004d9",
+      "size": 479680,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_09.csv",
+      "sha": "af2b65aeeae92a11b394d5147273f5b65929da52",
+      "size": 479765,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_10.csv",
+      "sha": "2b485f3b9a0609e94a18758f0bbce91e3045f7e0",
+      "size": 479746,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_11.csv",
+      "sha": "780cad0cd92512a1d15a074f3181be52bf01e72c",
+      "size": 479757,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_12.csv",
+      "sha": "9805b6717d4241b7d95f832fc3c1a8c2d18a176a",
+      "size": 479848,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_13.csv",
+      "sha": "eacd14f76720e5779d38e53dfb088cc75a828e14",
+      "size": 479935,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/ASTRO/ASTRO_14.csv",
+      "sha": "4ef5bedb44c12bdea2526ac2305b638531420796",
+      "size": 48708,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_01.csv",
+      "sha": "468163e0b20aea498387ab77a9096093b06aae07",
+      "size": 479865,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_02.csv",
+      "sha": "6b091a064a5e0c2f335726cd9e7b388d0bbf21ab",
+      "size": 479897,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_03.csv",
+      "sha": "6a854a2f233f8ef731dc6d36d7c6f49b67751b1f",
+      "size": 479706,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_04.csv",
+      "sha": "f1e218daea8dad1f475674ab64389a4db03a0ec9",
+      "size": 479852,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_05.csv",
+      "sha": "e970922b03f0168081e98eb43d2b7c2102531db9",
+      "size": 479749,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_06.csv",
+      "sha": "13570fa838dff0e2b0b465f1a2299ef4e0c1cc62",
+      "size": 479918,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_07.csv",
+      "sha": "b2738a5ca55bf3833fd0b8b8cb4f5062e695fd1c",
+      "size": 479906,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_08.csv",
+      "sha": "abb09a1fc2321c5ceaa97c8c835262be43685b6f",
+      "size": 479930,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_09.csv",
+      "sha": "6179aaec915ef4527d1301177e68527903863350",
+      "size": 479803,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_10.csv",
+      "sha": "7ebeac46f498e1d9667d9c6725a1d81b239590d3",
+      "size": 479762,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_11.csv",
+      "sha": "1fec50dbce71b614cf45d53aaebfaab11cc7d6ff",
+      "size": 479726,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/EXO/EXO_12.csv",
+      "sha": "c9f1f7d4e63bcc490c2934fdc89b0ee52bedd110",
+      "size": 154830,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/LENS/LENS_01.csv",
+      "sha": "1cd79010c8f380644979ce778ccd356df4b84e38",
+      "size": 4616,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/QED/QED_01.csv",
+      "sha": "3739cbeeb58277e6d09fed4d0870766553dc8177",
+      "size": 260264,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/TIDE/TIDE_01.csv",
+      "sha": "e8fa2e26b3da1794cd688c59c42f3f15c060c344",
+      "size": 39079,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_01.jsonl",
+      "sha": "196eb1f7122312fa6c82c65924a53e2d56b49a40",
+      "size": 479409,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_02.jsonl",
+      "sha": "ecbf9a45a7e1ac483cf29b24c3c12e2758bb4367",
+      "size": 479778,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_03.jsonl",
+      "sha": "a33911210bcdcf9c22905a06a9f33d565f53c33b",
+      "size": 479224,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_04.jsonl",
+      "sha": "87c823e352db488a1261493e34d23eb569b5f828",
+      "size": 479705,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_05.jsonl",
+      "sha": "0a6c5d4c9cfa4ece8527c68e044d605fd51117ac",
+      "size": 479221,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_06.jsonl",
+      "sha": "a2632af50a2ca08c67f8ae4ebd8dbe86335307df",
+      "size": 479862,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_07.jsonl",
+      "sha": "35b97e82d626087875e43a5097ecbd545855edfd",
+      "size": 479480,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_08.jsonl",
+      "sha": "0e2fcf6176adbfc9e991c170e01ac4bda33ea310",
+      "size": 479719,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_09.jsonl",
+      "sha": "1a47fae8ce419c78ba1088955118ff7987bab9b3",
+      "size": 479687,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_10.jsonl",
+      "sha": "0594bf94804bfa0645640e4d4bcb755b69bd451f",
+      "size": 479236,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_11.jsonl",
+      "sha": "9193f75dcc18845a19e5d7d5431b5e16f53a9fb3",
+      "size": 479712,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_12.jsonl",
+      "sha": "a7afff896a7a910470a578b28477177dea9ccb85",
+      "size": 479999,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_13.jsonl",
+      "sha": "a8968757ad69bc89ef197070e80bed0096571e24",
+      "size": 479253,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_14.jsonl",
+      "sha": "492fec06f6d4fb13d8e0cf2966db2e271d98691d",
+      "size": 479834,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_15.jsonl",
+      "sha": "2d9e4035d5aff210f2764aeced778769a08bc016",
+      "size": 479298,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_16.jsonl",
+      "sha": "ab5c85af063dd92f886d0e882f4c9183d892a736",
+      "size": 479199,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_17.jsonl",
+      "sha": "41c17f2f6a31c2b8db99787725288f4f56d700b6",
+      "size": 479932,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_18.jsonl",
+      "sha": "feaa7bf74e3bd941df5700847bd6c6ded87c5900",
+      "size": 479660,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_19.jsonl",
+      "sha": "f115822925d441f883e14414ce9e2380c5b7273d",
+      "size": 479904,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_20.jsonl",
+      "sha": "3fada204f9a84088fc8772d2468cac1328db6ed8",
+      "size": 479972,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_21.jsonl",
+      "sha": "1925f3a456648052a63632fca7bd41e17c1f7c9d",
+      "size": 479806,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_22.jsonl",
+      "sha": "c5a65508e001fa2706e42c715c3a7a0e826427d8",
+      "size": 479562,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_23.jsonl",
+      "sha": "8a7278460e0ee9b63dd062c06e591b81b24ab1a2",
+      "size": 479876,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_24.jsonl",
+      "sha": "849e490655ad85d1eccd2f4104db6f777b53a790",
+      "size": 479601,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_25.jsonl",
+      "sha": "b3d9de2da0bf104cf704f790449919ffcde1d4f5",
+      "size": 479581,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_26.jsonl",
+      "sha": "7ada6a7738d24debc06c5bce92207801420e5467",
+      "size": 479975,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_27.jsonl",
+      "sha": "29e2f1ce1a8502b154d974dbecceae8664db2a96",
+      "size": 479993,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_28.jsonl",
+      "sha": "8d7157209b6e7cbed5b6a1b47b2c8c2516eafec5",
+      "size": 479987,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_29.jsonl",
+      "sha": "cf8e278143ea77dff5a213a11b24197665c77a31",
+      "size": 479857,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_30.jsonl",
+      "sha": "31c0220ad2c0f41f50f12838277b6aa7a0d9b788",
+      "size": 479222,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/ASTRO/ASTRO_31.jsonl",
+      "sha": "4936bbcd8a6373824f3ce9ebcee395870b5ecc06",
+      "size": 471460,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_01.jsonl",
+      "sha": "9bd33240718ae5655c80b5089da3f6cb7cc2a5cf",
+      "size": 479555,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_02.jsonl",
+      "sha": "11ee24f1f4e442ed6e5ac09dc48b1073797cac97",
+      "size": 479538,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_03.jsonl",
+      "sha": "1524230abe2ba7f88920b3d8caa3598eaa177755",
+      "size": 479656,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_04.jsonl",
+      "sha": "1a538eb2497b468a58d1e4d00d96ddb88c6142ca",
+      "size": 479540,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_05.jsonl",
+      "sha": "e4a70394e773ad7bf3c2dd054adde08c0898ada6",
+      "size": 479845,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_06.jsonl",
+      "sha": "77cb5c765d4f9076eecb201314ad5c84c95233c4",
+      "size": 479373,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_07.jsonl",
+      "sha": "1af301f29a82050893b378a7b5551541624439e5",
+      "size": 479582,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_08.jsonl",
+      "sha": "4e314983c95f596aac5547d9e336a83b73393474",
+      "size": 479300,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_09.jsonl",
+      "sha": "760802ee60b74f56e4aa999035e1ab71308ebd81",
+      "size": 479571,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_10.jsonl",
+      "sha": "42bcf418f1cb34e194aa5f1dbf2bc497fb3530bd",
+      "size": 479037,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_11.jsonl",
+      "sha": "e6ad71a39fbae0146603b8bca925a4a30b25d1bd",
+      "size": 479822,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_12.jsonl",
+      "sha": "02e09ae58e6a9163b9011ae8c975fbfa00e76584",
+      "size": 479528,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_13.jsonl",
+      "sha": "46e288b83eeba8b8915a83da657f3e86d3e7149a",
+      "size": 479176,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_14.jsonl",
+      "sha": "01ff131f230191e64d5fe19a7d5046980cc4acd3",
+      "size": 479580,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_15.jsonl",
+      "sha": "ad3b4491982cfba1330ff1922c76e1553afb37da",
+      "size": 479979,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_16.jsonl",
+      "sha": "aad96abb1b94ba7d33fb6efce184e746bd9ed3f0",
+      "size": 479787,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_17.jsonl",
+      "sha": "db01b0cf517166d7d2f832d9e4424d4bcba3019c",
+      "size": 479149,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_18.jsonl",
+      "sha": "4e3d78803be0ce1ded00dc57a41507ceb6a290c0",
+      "size": 479679,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_19.jsonl",
+      "sha": "16a85490f6b1910bd94157f68ebfa2ec7d74a29a",
+      "size": 479548,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_20.jsonl",
+      "sha": "e393e82cc6dfcc23baa5c95b73e05f671dedc8ab",
+      "size": 479890,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_21.jsonl",
+      "sha": "a0aaf483a4427d374c9f1270515f6fbd7e527b02",
+      "size": 479997,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_22.jsonl",
+      "sha": "62a4d0159fe50217e61c1583e9532e6a015294c0",
+      "size": 479161,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_23.jsonl",
+      "sha": "2f851c2b85ed11c80156e9a872e054c0b6bd8bfa",
+      "size": 479377,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_24.jsonl",
+      "sha": "e1c7cfa1d3298ec48c7e00c43866892ada842e4b",
+      "size": 479448,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_25.jsonl",
+      "sha": "12d3a491222944c97bcd28531e6fd0bd3e36aab2",
+      "size": 479804,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_26.jsonl",
+      "sha": "4ac68e3b8d73cc35084d5b23bcaa638eeb477f22",
+      "size": 479902,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/EXO/EXO_27.jsonl",
+      "sha": "9c82247e38b2266494e420b3f83c2732227a3149",
+      "size": 293628,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/LENS/LENS_01.jsonl",
+      "sha": "01c164bf22ce2f80b6c95ff1f0bb9d76247efa63",
+      "size": 10985,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/QED/QED_01.jsonl",
+      "sha": "f4639693a383c84555f4927e940a9d18aa738170",
+      "size": 479278,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/QED/QED_02.jsonl",
+      "sha": "c6db91ea9bcd32f0fe80b55ead5b62a32cea5542",
+      "size": 91017,
+      "mode": "100644"
+    },
+    {
+      "path": "catalogue/jsonl/TIDE/TIDE_01.jsonl",
+      "sha": "4ed1d845356720037e32d6865c0bcc8dace27d77",
+      "size": 96493,
+      "mode": "100644"
+    },
+    {
+      "path": "receipts/ABLATIONS.json",
+      "sha": "44bbbe8da8e066aac120128e8999018a854e2961",
+      "size": 471,
+      "mode": "100644"
+    },
+    {
+      "path": "receipts/HELD_IN_PROPRIETARY_FOLDER_SHA256.txt",
+      "sha": "0c7235ba7028ebe38ae1d02b6e5d156147cfa255",
+      "size": 491,
+      "mode": "100644"
+    },
+    {
+      "path": "receipts/PROOF_RECEIPT.json",
+      "sha": "32680b1ab958da592255acdafb0cc13d3868731a",
+      "size": 589,
+      "mode": "100644"
+    },
+    {
+      "path": "receipts/RETIRED_IDS.json",
+      "sha": "df15c84613ccea19c64f8c66e41a6dcdcde1ae3c",
+      "size": 3474,
+      "mode": "100644"
+    },
+    {
+      "path": "receipts/SECOND_KERNEL_NANODA.json",
+      "sha": "2a97b1258de5ef8781fc5cc9adb4962ea4c85de8",
+      "size": 383,
+      "mode": "100644"
+    },
+    {
+      "path": "receipts/SHA256SUMS.txt",
+      "sha": "10412426bd8bab491415659d02854579b54bdd0e",
+      "size": 10050,
+      "mode": "100644"
+    },
+    {
+      "path": "receipts/STATION8_SUMMARY.json",
+      "sha": "5415060c39a7e386397ed5fab631be61287b863a",
+      "size": 823,
+      "mode": "100644"
+    }
+  ]
+}
