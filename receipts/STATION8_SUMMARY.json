@@ -1,0 +1,24 @@
+{
+ "equations_run": 30424,
+ "produced": 30424,
+ "verified": 30424,
+ "logged_steps": 522226,
+ "exact_multiplies": 2988747,
+ "run_milliseconds": 6837,
+ "results_sha256_private_file": "849840f7765fb16ec310e1558e90fc13f2b94964ab63fce6179d7ec6c8c85864",
+ "planted_lies_coefficient_doubled": {
+  "planted": 982,
+  "refused": 982,
+  "results_sha256": "ae8df6df25e35d44d6614438482fe19feb2206babce76f9b69903347947953a4"
+ },
+ "drift_every_coefficient_nudged_one_part_in_2^52": {
+  "run": 30424,
+  "refused": 30424,
+  "results_sha256": "6950bf8fb2cfc832442a572d20a2f362fc63fd5d500e2406e5ba3c1033bae8aa"
+ },
+ "floating_point_coefficients": {
+  "run": 30424,
+  "refused": 1,
+  "note": "the one equation whose coefficient a 64-bit float cannot hold exactly (V5-ASTRO-02411) was refused; every other coefficient fits a float exactly"
+ }
+}

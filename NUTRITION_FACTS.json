@@ -1,0 +1,366 @@
+{
+ "serving": "one equation",
+ "servings": 30424,
+ "made_in": "one run",
+ "funnel": {
+  "joints": 89062,
+  "taken_out_by_the_rule_book": 3852,
+  "taken_out_in_the_literature_check": 266,
+  "kept": 84944,
+  "batch_one": 30424,
+  "held_in_the_proprietary_folder": 54520
+ },
+ "retired_ids": 175,
+ "stats": {
+  "equations": 30424,
+  "by_stack": {
+   "ASTRO": 16156,
+   "EXO": 13508,
+   "TIDE": 115,
+   "LENS": 13,
+   "QED": 632
+  },
+  "by_hidden_removed": {
+   "2": 2123,
+   "3": 7208,
+   "4": 11130,
+   "5": 7671,
+   "6": 2008,
+   "7": 284
+  },
+  "by_size": {
+   "3": 4,
+   "4": 258,
+   "5": 6826,
+   "6": 23336
+  },
+  "by_closures": {
+   "3": 2411,
+   "4": 8446,
+   "5": 12855,
+   "6": 6712
+  },
+  "all_closure_equations": 8980,
+  "total_hidden_readings_removed": 122781,
+  "readings_behind_quantities": 152407,
+  "readings_left_in_equations": 29626,
+  "mean_members": 5.76,
+  "mean_closures": 4.78,
+  "distinct_closures_used": 89,
+  "most_used_closures": [
+   [
+    "ASTRO",
+    "yrel",
+    4741
+   ],
+   [
+    "ASTRO",
+    "rg2",
+    4732
+   ],
+   [
+    "ASTRO",
+    "betap",
+    4281
+   ],
+   [
+    "ASTRO",
+    "gamc",
+    4044
+   ],
+   [
+    "ASTRO",
+    "vA2",
+    3968
+   ],
+   [
+    "ASTRO",
+    "Psyn",
+    3849
+   ],
+   [
+    "ASTRO",
+    "GamEdd",
+    3591
+   ],
+   [
+    "EXO",
+    "vescp2",
+    3398
+   ],
+   [
+    "EXO",
+    "gp",
+    3393
+   ],
+   [
+    "ASTRO",
+    "EB",
+    3361
+   ],
+   [
+    "EXO",
+    "crossPlanet2",
+    3351
+   ],
+   [
+    "ASTRO",
+    "nuc",
+    3215
+   ]
+  ],
+  "by_stack_detail": {
+   "ASTRO": {
+    "equations": 16156,
+    "hidden": 62064,
+    "before": 76723,
+    "after": 14659
+   },
+   "EXO": {
+    "equations": 13508,
+    "hidden": 58465,
+    "before": 72497,
+    "after": 14032
+   },
+   "TIDE": {
+    "equations": 115,
+    "hidden": 348,
+    "before": 534,
+    "after": 186
+   },
+   "LENS": {
+    "equations": 13,
+    "hidden": 36,
+    "before": 63,
+    "after": 27
+   },
+   "QED": {
+    "equations": 632,
+    "hidden": 1868,
+    "before": 2590,
+    "after": 722
+   }
+  },
+  "serving_sizes": [
+   {
+    "readings_behind": 3,
+    "readings_left": 0,
+    "equations": 76
+   },
+   {
+    "readings_behind": 3,
+    "readings_left": 1,
+    "equations": 131
+   },
+   {
+    "readings_behind": 4,
+    "readings_left": 0,
+    "equations": 1846
+   },
+   {
+    "readings_behind": 4,
+    "readings_left": 1,
+    "equations": 2864
+   },
+   {
+    "readings_behind": 4,
+    "readings_left": 2,
+    "equations": 1238
+   },
+   {
+    "readings_behind": 5,
+    "readings_left": 0,
+    "equations": 5030
+   },
+   {
+    "readings_behind": 5,
+    "readings_left": 1,
+    "equations": 8316
+   },
+   {
+    "readings_behind": 5,
+    "readings_left": 2,
+    "equations": 4146
+   },
+   {
+    "readings_behind": 5,
+    "readings_left": 3,
+    "equations": 754
+   },
+   {
+    "readings_behind": 6,
+    "readings_left": 0,
+    "equations": 1744
+   },
+   {
+    "readings_behind": 6,
+    "readings_left": 1,
+    "equations": 2568
+   },
+   {
+    "readings_behind": 6,
+    "readings_left": 2,
+    "equations": 963
+   },
+   {
+    "readings_behind": 6,
+    "readings_left": 3,
+    "equations": 122
+   },
+   {
+    "readings_behind": 7,
+    "readings_left": 0,
+    "equations": 284
+   },
+   {
+    "readings_behind": 7,
+    "readings_left": 1,
+    "equations": 264
+   },
+   {
+    "readings_behind": 7,
+    "readings_left": 2,
+    "equations": 73
+   },
+   {
+    "readings_behind": 7,
+    "readings_left": 3,
+    "equations": 5
+   }
+  ],
+  "by_stack_hidden": {
+   "ASTRO": {
+    "2": 1134,
+    "3": 4349,
+    "4": 6738,
+    "5": 3815,
+    "6": 118,
+    "7": 2
+   },
+   "EXO": {
+    "2": 753,
+    "3": 2521,
+    "4": 4228,
+    "5": 3834,
+    "6": 1890,
+    "7": 282
+   },
+   "TIDE": {
+    "2": 36,
+    "3": 46,
+    "4": 27,
+    "5": 6
+   },
+   "LENS": {
+    "2": 6,
+    "3": 5,
+    "4": 1,
+    "5": 1
+   },
+   "QED": {
+    "2": 194,
+    "3": 287,
+    "4": 136,
+    "5": 15
+   }
+  }
+ },
+ "certificates": {
+  "equations": 30424,
+  "holding": 30424,
+  "held_for_later_release": true
+ },
+ "sum_stamp": {
+  "stamped": 4,
+  "laws": 4,
+  "lies_refused": 13,
+  "lies": 13
+ },
+ "proofs": {
+  "modules": 65,
+  "module_failures": 0,
+  "module_seconds_summed": 3618,
+  "equation_declarations_axiom_free": 30424,
+  "by_stack": {
+   "ASTRO": 16156,
+   "EXO": 13508,
+   "LENS": 13,
+   "QED": 632,
+   "TIDE": 115
+  },
+  "other_lines_in_logs": 0,
+  "definition_standard_form_checks_axiom_free": 89,
+  "kernel_lemmas_axiom_free": 6,
+  "catalogue_equations": 30424,
+  "all_equations_proved": true,
+  "first_full_build_of_the_pack": {
+   "module_seconds_summed": 3242,
+   "equations": 30567,
+   "note": "same proof kernel; the final rebuild shared the two cores with other jobs during its first modules"
+  }
+ },
+ "second_kernel": {
+  "scope": "whole V5 pack: kernel lemmas, all definitions and standard forms, all 30,424 equations",
+  "declarations_exported": 30519,
+  "export_bytes": 83023038,
+  "axiom_declarations_in_export": 0,
+  "nanoda_exit": 0,
+  "report": [
+   "Checked 30895 declarations with no typechecker errors, 1 pretty printer errors: [",
+   "    \"Unable to print axioms\","
+  ],
+  "export_secs": 5.0,
+  "check_secs": 525.0
+ },
+ "station8": {
+  "equations_run": 30424,
+  "produced": 30424,
+  "verified": 30424,
+  "logged_steps": 522226,
+  "exact_multiplies": 2988747,
+  "run_milliseconds": 6837,
+  "results_sha256_private_file": "849840f7765fb16ec310e1558e90fc13f2b94964ab63fce6179d7ec6c8c85864",
+  "planted_lies_coefficient_doubled": {
+   "planted": 982,
+   "refused": 982,
+   "results_sha256": "ae8df6df25e35d44d6614438482fe19feb2206babce76f9b69903347947953a4"
+  },
+  "drift_every_coefficient_nudged_one_part_in_2^52": {
+   "run": 30424,
+   "refused": 30424,
+   "results_sha256": "6950bf8fb2cfc832442a572d20a2f362fc63fd5d500e2406e5ba3c1033bae8aa"
+  },
+  "floating_point_coefficients": {
+   "run": 30424,
+   "refused": 1,
+   "note": "the one equation whose coefficient a 64-bit float cannot hold exactly (V5-ASTRO-02411) was refused; every other coefficient fits a float exactly"
+  }
+ },
+ "ablations": {
+  "stamp_coefficient_doubled": {
+   "refused": 30424,
+   "of": 30424
+  },
+  "stamp_quantity_taken_out": {
+   "refused": 30424,
+   "of": 30424
+  },
+  "stamp_power_raised_by_one": {
+   "refused": 30424,
+   "of": 30424
+  },
+  "lean_planted_false_equations": {
+   "planted_false_equations": 173,
+   "rejected_by_lean": 173
+  },
+  "second_kernel_teeth": "nanoda, given a one-line proof that uses propositional extensionality, exits with: export file declares unpermitted axiom \"propext\""
+ },
+ "comparisons": {
+  "kept_V5_over_V4": "84944/4921 (about seventeen times)",
+  "batch_one_over_V4_keep": "30424/4921 (about six times)",
+  "batch_one_over_V4_pack": "30424/12541 (more than double)",
+  "by_hand_hours_at_15_minutes_each": 7606,
+  "station8_equations_per_second": 4450,
+  "station8_steps_per_second": 76382
+ }
+}
