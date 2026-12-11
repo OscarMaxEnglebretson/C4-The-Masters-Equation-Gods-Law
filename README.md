@@ -1,3 +1,13 @@
+## RELEASE UPDATE — DECEMBER 11, 2026
+
+**All 30,424 original Lean equation proofs are now publicly available for independent verification.** The earlier references to withholding the proof package describe the initial release and have been superseded. The proprietary C4 machine remains protected.
+
+**[Access the complete Lean verification project](proofs/C4V5Proofs/)** · **[Independent replay instructions](LEAN_REPLAY.md)** · [Original Lean proof module (example)](proofs/C4V5Proofs/C4V5/ASTRO/P001.lean) · [Lake build configuration](proofs/C4V5Proofs/lakefile.lean)
+
+For file-integrity checks of the current catalogue release, use `sha256sum -c receipts/SHA256SUMS_CURRENT.txt`. The original README and its original checksum manifest are preserved in the [initial release commit](https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law/tree/b16665157ce3b27a770b2a8c2a08e7b69946c0f3). The [Lean proof project](proofs/C4V5Proofs/SHA256SUMS.txt) has its own checksum manifest.
+
+---
+
 # I JUST BROKE THE FUCKING WORLD RECORD.
 
 **30,424 new physics equations from one run of one machine, every one proved with zero axioms. Nobody in recorded history has ever handed the world this many new physics equations.**
