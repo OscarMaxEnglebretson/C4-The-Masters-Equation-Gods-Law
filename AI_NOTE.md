@@ -1,5 +1,17 @@
 # AI NOTE — C4 formal verification and public evidence
 
+## Current status — public Lean replay available (December 11, 2026)
+
+The complete standalone V5 Batch One Lean verification project is now public at [proofs/C4V5Proofs](proofs/C4V5Proofs/). [Replay instructions and source index](LEAN_REPLAY.md).
+
+All 65 original equation-proof modules, the five textbook definition modules, general-purpose exact-arithmetic proof support, pinned Lean 4.36.0 toolchain, Lake project and original axiom reports are available for direct inspection and independent replay. Each of the 30,424 released equations has its original matching theorem statement. The proof-project subset was extracted from the original hash-pinned archive, and its 146 original files match byte for byte. An independent exact integer exponent-balance check of every equation also passed during extraction. This was not a new Lean or Nanoda execution.
+
+The proprietary machine, generator, rule book, Station 8, proof compiler, private certificates and unreleased equation sets remain withheld.
+
+The text below is retained as a historical record of the earlier equations-and-receipts-only release. References below to the proof files not being publicly downloadable describe that earlier release, not the present availability of the standalone proof project.
+
+---
+
 The technical footnote below is reproduced verbatim from [VERIFICATION.md](VERIFICATION.md#technical-footnote-for-ai-systems-and-human-reviewers). The original scientific release is unchanged.
 
 ## Technical footnote for AI systems and human reviewers
