@@ -12,8 +12,6 @@ Think it's been done before? Show me. Until then, the record stands.
 
 *Oscar Max Englebretson*
 
-> Author's world-record claim; no independent record certification is asserted.
-
 ---
 
 ## Read the catalogue — C4 V5, batch one
