@@ -1,0 +1,23 @@
+{
+ "modules": 65,
+ "module_failures": 0,
+ "module_seconds_summed": 3618,
+ "equation_declarations_axiom_free": 30424,
+ "by_stack": {
+  "ASTRO": 16156,
+  "EXO": 13508,
+  "LENS": 13,
+  "QED": 632,
+  "TIDE": 115
+ },
+ "other_lines_in_logs": 0,
+ "definition_standard_form_checks_axiom_free": 89,
+ "kernel_lemmas_axiom_free": 6,
+ "catalogue_equations": 30424,
+ "all_equations_proved": true,
+ "first_full_build_of_the_pack": {
+  "module_seconds_summed": 3242,
+  "equations": 30567,
+  "note": "same proof kernel; the final rebuild shared the two cores with other jobs during its first modules"
+ }
+}

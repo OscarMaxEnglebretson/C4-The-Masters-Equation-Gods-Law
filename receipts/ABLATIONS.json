@@ -1,0 +1,19 @@
+{
+ "stamp_coefficient_doubled": {
+  "refused": 30424,
+  "of": 30424
+ },
+ "stamp_quantity_taken_out": {
+  "refused": 30424,
+  "of": 30424
+ },
+ "stamp_power_raised_by_one": {
+  "refused": 30424,
+  "of": 30424
+ },
+ "lean_planted_false_equations": {
+  "planted_false_equations": 173,
+  "rejected_by_lean": 173
+ },
+ "second_kernel_teeth": "nanoda, given a one-line proof that uses propositional extensionality, exits with: export file declares unpermitted axiom \"propext\""
+}

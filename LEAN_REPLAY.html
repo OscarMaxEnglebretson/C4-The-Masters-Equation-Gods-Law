@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lean replay | Oscar Max Englebretson — C4</title><meta name="description" content="Replay every Lean proof of C4 V5 batch one yourself."><meta name="author" content="Oscar Max Englebretson"><meta name="robots" content="index,follow"><link rel="canonical" href="https://oscarmaxenglebretson.github.io/C4-The-Masters-Equation-Gods-Law/LEAN_REPLAY.html"><link rel="stylesheet" href="assets/site.css?v=3"><meta property="og:title" content="Lean replay"><meta property="og:type" content="website"><meta property="og:url" content="https://oscarmaxenglebretson.github.io/C4-The-Masters-Equation-Gods-Law/LEAN_REPLAY.html"><meta name="theme-color" content="#06112c"></head><body><a class="skip" href="#main">Skip to content</a><header class="mast"><div class="topline"><span class="record">WORLD RECORD HOLDER</span><span class="trophies">🏆 🥇🏆</span><a class="source-link" href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law">Original research on GitHub ↗</a></div><a class="brand" href="index.html">Oscar Max Englebretson</a><div class="sub">C4 · THE MASTER’S EQUATION · GOD’S LAW</div><nav class="nav" aria-label="Research navigation"><a href="index.html">Home</a><a href="LETTER_FROM_MAX.html">Letter from Max</a><a href="STANDOUTS.html">Standouts</a><a href="NUTRITION_FACTS.html">Nutrition facts</a><a href="LITERATURE_CHECK.html">Literature check</a><a href="catalogue/index.html">Catalogue</a><a href="VERIFICATION.html">Formal verification</a><a href="receipts/index.html">Receipts</a><a href="files.html">All files</a></nav></header><main class="wrap" id="main"><div class="article"><div class="sourcebar"><a href="LEAN_REPLAY.md" download>Download LEAN_REPLAY.md</a><a href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law/blob/172de8b46db4904948d5c03748ac67c53ccf4646/LEAN_REPLAY.md">GitHub source</a></div><h1 id="c4-v5-public-lean-verification">C4 V5 — public Lean verification</h1>
+<p>Oscar Max Englebretson · C4 · December 11, 2026</p>
+<p><strong>All 30,424 released equations now have publicly available original Lean source proofs.</strong> The standalone project is <a href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law/tree/172de8b46db4904948d5c03748ac67c53ccf4646/proofs/C4V5Proofs">proofs/C4V5Proofs</a>, with its <a href="proofs/C4V5Proofs/README.md">README</a>, <a href="proofs/C4V5Proofs/lakefile.lean">Lake configuration</a>, <a href="proofs/C4V5Proofs/lean-toolchain">pinned toolchain</a>, <a href="proofs/C4V5Proofs/C4V5.lean">root imports</a>, <a href="proofs/C4V5Proofs/C4V5/Kernel.lean">mathematical proof support</a>, <a href="proofs/C4V5Proofs/build_exits.jsonl">build exits</a> and <a href="proofs/C4V5Proofs/SHA256SUMS.txt">SHA-256 manifest</a>.</p>
+<h2 id="reproduce-the-verification">Reproduce the verification</h2>
+<p>Install the <a href="https://lean-lang.org/install/">official Lean toolchain manager</a>, then clone this repository and run:</p>
+<pre><code class="language-sh">git clone https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law.git
+cd C4-The-Masters-Equation-Gods-Law/proofs/C4V5Proofs
+sha256sum -c SHA256SUMS.txt
+lake build
+</code></pre>
+<p>The project pins Lean 4.36.0 and declares no external Lean dependencies. Each equation includes a <code>#print axioms</code> command. Every released equation prints <code>does not depend on any axioms</code> in the original output files.</p>
+<p>To examine a specific module after building:</p>
+<pre><code class="language-sh">lake env lean C4V5/ASTRO/P001.lean
+</code></pre>
+<h2 id="source-index">Source index</h2>
+<table>
+<thead>
+<tr>
+<th>Stack</th>
+<th style="text-align: right;">Published equations</th>
+<th style="text-align: right;">Proof modules</th>
+<th>Original source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ASTRO</td>
+<td style="text-align: right;">16,156</td>
+<td style="text-align: right;">33</td>
+<td><a href="proofs/C4V5Proofs/C4V5/ASTRO/Defs.lean">Definitions</a> · <a href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law/tree/172de8b46db4904948d5c03748ac67c53ccf4646/proofs/C4V5Proofs/C4V5/ASTRO">Proofs and logs</a></td>
+</tr>
+<tr>
+<td>EXO</td>
+<td style="text-align: right;">13,508</td>
+<td style="text-align: right;">28</td>
+<td><a href="proofs/C4V5Proofs/C4V5/EXO/Defs.lean">Definitions</a> · <a href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law/tree/172de8b46db4904948d5c03748ac67c53ccf4646/proofs/C4V5Proofs/C4V5/EXO">Proofs and logs</a></td>
+</tr>
+<tr>
+<td>QED</td>
+<td style="text-align: right;">632</td>
+<td style="text-align: right;">2</td>
+<td><a href="proofs/C4V5Proofs/C4V5/QED/Defs.lean">Definitions</a> · <a href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law/tree/172de8b46db4904948d5c03748ac67c53ccf4646/proofs/C4V5Proofs/C4V5/QED">Proofs and logs</a></td>
+</tr>
+<tr>
+<td>TIDE</td>
+<td style="text-align: right;">115</td>
+<td style="text-align: right;">1</td>
+<td><a href="proofs/C4V5Proofs/C4V5/TIDE/Defs.lean">Definitions</a> · <a href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law/tree/172de8b46db4904948d5c03748ac67c53ccf4646/proofs/C4V5Proofs/C4V5/TIDE">Proofs and logs</a></td>
+</tr>
+<tr>
+<td>LENS</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">1</td>
+<td><a href="proofs/C4V5Proofs/C4V5/LENS/Defs.lean">Definitions</a> · <a href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law/tree/172de8b46db4904948d5c03748ac67c53ccf4646/proofs/C4V5Proofs/C4V5/LENS">Proofs and logs</a></td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>30,424</strong></td>
+<td style="text-align: right;"><strong>65</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>For example, catalogue ID <code>V5-ASTRO-00001</code> corresponds to theorem <code>C4V5.ASTRO.V5_ASTRO_00001</code> in <a href="proofs/C4V5Proofs/C4V5/ASTRO/P001.lean">ASTRO/P001.lean</a>. Each named quantity is defined in that stack's <code>Defs.lean</code>.</p>
+<h2 id="recorded-verification-and-extraction-checks">Recorded verification and extraction checks</h2>
+<p>The original archive matches the SHA-256 fingerprint published before release. The 146 original proof-project files and logs match that archive byte for byte. All 30,424 catalogue IDs and equations matched the original theorem declarations. All 30,424 independent exact integer exponent-balance comparisons passed during extraction. The original reports cover 30,424 axiom-free equation declarations, 89 axiom-free standard-form checks, six axiom-free kernel lemma reports, and 65 module exits with zero failures. See the <a href="receipts/PROOF_RECEIPT.json">original Lean receipt</a>, <a href="receipts/SECOND_KERNEL_NANODA.json">original Nanoda receipt</a>, and <a href="receipts/HELD_IN_PROPRIETARY_FOLDER_SHA256.txt">pinned original archive fingerprint</a>.</p>
+<p>The proofs establish exact identities with the textbook definitions in the project.</p>
+<p>For Roman. Because of Janet.</p></div></main><footer class="footer"><div class="footer-mark">C4</div><div class="dedication dedication-footer">For Roman. Because of Janet.</div><p><a class="cta secondary" href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law">Open the original GitHub repository ↗</a></p><a href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law">GitHub source repository</a> · <a href="files.html">Public release files</a> · Source commit <a href="https://github.com/OscarMaxEnglebretson/C4-The-Masters-Equation-Gods-Law/commit/172de8b46db4904948d5c03748ac67c53ccf4646">172de8b46db4</a></footer></body></html>

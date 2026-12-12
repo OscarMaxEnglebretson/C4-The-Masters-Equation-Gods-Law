@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oscarmaxenglebretson.github.io/C4-The-Masters-Equation-Gods-Law/sitemap.xml
