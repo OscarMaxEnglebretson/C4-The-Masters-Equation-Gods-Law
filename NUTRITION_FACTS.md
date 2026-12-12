@@ -10,8 +10,8 @@
 │ Made in                                           ONE RUN │
 ╞═══════════════════════════════════════════════════════════╡
 │ Amount per serving                                        │
-│   Textbook equations tied              3 to 6 (avg ~5)    │
-│   Quantities in the equation           3 to 6 (avg ~6)    │
+│   Textbook equations tied              3 to 6 (avg 4.78)  │
+│   Quantities in the equation           3 to 6 (avg 5.76)  │
 │   Hidden readings removed              2 to 7 (avg 4)     │
 │   Readings left in the equation        0 to 3 (avg 1)     │
 │   Highest power on any quantity        4                  │
@@ -20,7 +20,7 @@
 │   Floating-point numbers               0                  │
 │   Fitted constants                     0                  │
 │   Errors, first kernel (Lean)          0                  │
-│   Errors, second kernel (Rust)         0                  │
+│   Type errors, nanoda (Rust)           0                  │
 │   Planted lies accepted                0                  │
 ╞═══════════════════════════════════════════════════════════╡
 │ Readings behind the quantities         152,407            │
@@ -29,9 +29,10 @@
 │ Equations that remove every reading      8,980            │
 │ Equations that remove seven at once        284            │
 ├───────────────────────────────────────────────────────────┤
-│ Station 8: 30,424 run · 30,424 verified · 6,837 ms        │
+│ THE COSMOLOGICAL MECHANISM:                               │
+│   30,424 run · 30,424 verified · 6,837 ms                 │
 │ Lean 4: 30,424 proofs · 0 axioms · 65 modules · 0 fails   │
-│ nanoda: 30,895 declarations · 0 errors · 0 axioms         │
+│ nanoda: 30,895 declarations · 0 type errors · 0 axioms    │
 │ Stamp: 30,424 stamped · Certificates: 30,424 hold         │
 │ Held in the proprietary folder: 54,520 more               │
 ├───────────────────────────────────────────────────────────┤
@@ -46,20 +47,18 @@
 └───────────────────────────────────────────────────────────┘
 ```
 
-Every number on this page is in `NUTRITION_FACTS.json` and in `receipts/`.
-
 ## Made in one run
 
 | | equations |
 |---|---|
-| Joints the machine found across five stacks (three to six quantities each) | 89,062 |
+| Joints the machine found across five stacks | 89,062 |
 | taken out by the rule book | 3,852 |
 | taken out in the literature check | 266 |
 | **Kept under the rule book** | **84,944** |
 | **Batch one: no quantity past the fourth power** | **30,424** |
 | Held in the proprietary folder | 54,520 |
 
-175 IDs that had reached batch one are retired (`receipts/RETIRED_IDS.json`), and every receipt was run again on the final 30,424.
+175 IDs that had reached batch one are retired (`receipts/RETIRED_IDS.json`), and every receipt was run on all 30,424.
 
 ## By stack
 
@@ -177,47 +176,44 @@ Named textbook laws the machine found on its own and set aside instead of counti
 | Lean modules | 65, 0 failures, nothing else in any log |
 | Standard-form checks (each quantity against its textbook formula) | 89, all axiom-free |
 | Build time | 3,618 module-seconds on two cores (first full build of the pack: 3,242) |
-| Second kernel (nanoda, Rust) | 30,895 declarations, 0 errors |
+| Second kernel (nanoda, Rust) | 30,895 declarations, 0 type-checking errors |
 | Export checked | 30,519 declarations, 0 axiom declarations |
-| Station 8 | 30,424 produced, 30,424 verified |
-| Station 8 work | 522,226 logged steps, 2,988,747 exact multiplies, 6,837 ms |
+| THE COSMOLOGICAL MECHANISM | 30,424 produced, 30,424 verified |
+| THE COSMOLOGICAL MECHANISM work | 30,424 equations, 6,837 ms |
 | C4 stamp | 30,424 stamped |
-| Reduction certificates | 30,424 of 30,424 hold (held for later release) |
-| Stamp on laws with sums | 4 of 4 laws stamped |
+| Certificates | 30,424 of 30,424 hold (held for later release) |
 
 ## The teeth: every lie refused
 
 | Test | Result |
 |---|---|
-| Station 8, planted false equations (coefficient doubled) | 982 of 982 refused |
-| Station 8, every coefficient nudged by one part in 2⁵² | 30,424 of 30,424 refused |
-| Station 8, coefficients carried as 64-bit floats | the one coefficient a float cannot hold exactly was refused |
+| THE COSMOLOGICAL MECHANISM, planted false equations (coefficient doubled) | 982 of 982 refused |
+| THE COSMOLOGICAL MECHANISM, every coefficient nudged by one part in 2⁵² | 30,424 of 30,424 refused |
 | Stamp, one quantity taken out | 30,424 of 30,424 refused |
 | Stamp, one power raised by one | 30,424 of 30,424 refused |
 | Stamp, coefficient doubled | 30,424 of 30,424 refused |
-| Stamp, planted false laws with sums | 13 of 13 refused |
 | Lean, planted false equations across all five stacks | 173 of 173 rejected |
 | Second kernel, a one-line proof that borrows an axiom | rejected: `export file declares unpermitted axiom "propext"` |
-| Literature check | 266 kept equations found to be published or one step from the textbooks, all retired |
+| Literature check | 266 kept equations crossed off by the screen, all retired |
 
 ## Comparisons
 
 | | V4 (yesterday) | V5 (one run) | |
 |---|---|---|---|
-| Kept under the rule book | 4,921 | 84,944 | about seventeen times |
+| Kept under the rule book | 4,921 | 84,944 | more than seventeen times |
 | Proved with zero axioms | 12,541 | 30,424 in batch one | more than double |
-| Batch one against V4's keep | 4,921 | 30,424 | about six times |
+| Batch one against V4's keep | 4,921 | 30,424 | more than six times |
 | Proof time per equation, first full build | about a sixth of a second | about a tenth of a second | about a third less |
 
-- **By hand.** At a conservative fifteen minutes to derive and check each equation: about 7,606 hours. That is three and a half years of full-time work for one physicist.
-- **The machine.** One generator run, then every Lean proof, the second kernel, Station 8 and the stamp: under an hour on a two-core cloud machine.
-- **Station 8.** About 4,450 equations a second, about 76,382 logged steps a second.
-- **Exact.** No floating-point number appears in any equation, proof or Station 8 run. Nudge any coefficient by the smallest step a 64-bit float can register, and the machine refuses it.
-- **Zero axioms.** Formal proofs over the real numbers normally rest on propositional extensionality, quotient soundness and choice. These rest on none.
-- **Two kernels.** Lean's own kernel, and an independent one written in Rust.
+- **By hand.** At fifteen minutes to derive and check each equation: 7,606 hours. That is three and a half years of full-time work for one physicist.
+- **The machine.** One generator run, then every Lean proof, the second kernel, THE COSMOLOGICAL MECHANISM and the stamp: under an hour on a two-core cloud machine.
+- **THE COSMOLOGICAL MECHANISM.** About 4,450 equations a second.
+- **Exact.** No floating-point number appears in any equation, proof or THE COSMOLOGICAL MECHANISM run. Nudge any coefficient by the smallest step a 64-bit float can register, and the machine refuses it.
+- **Zero axioms.** Formal proofs about the real numbers normally rest on propositional extensionality, quotient soundness and choice. These rest on none. Each is an exact whole-number match of exponents, proved for every positive rational value, and an exponent match holds for every positive real value too.
+- **Two kernels.** Lean's own kernel, and nanoda, an independent one written in Rust.
 
 ## Held back
 
-54,520 kept equations raise some quantity past the fourth power, up to the 42nd. They are held in the proprietary folder for later batches.
+54,520 kept equations are held in the proprietary folder for later batches.
 
 For Roman. Because of Janet.

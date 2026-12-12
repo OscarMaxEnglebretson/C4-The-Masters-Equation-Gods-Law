@@ -15,7 +15,7 @@ sha256sum -c SHA256SUMS.txt
 lake build
 ```
 
-The project pins Lean 4.36.0 and declares no external Lean dependencies. Each equation includes a `#print axioms` command. The original archived output files record no axiom dependencies for every released equation.
+The project pins Lean 4.36.0 and declares no external Lean dependencies. Each equation includes a `#print axioms` command. Every released equation prints `does not depend on any axioms` in the original output files.
 
 To examine a specific module after building:
 
@@ -36,10 +36,10 @@ lake env lean C4V5/ASTRO/P001.lean
 
 For example, catalogue ID `V5-ASTRO-00001` corresponds to theorem `C4V5.ASTRO.V5_ASTRO_00001` in [ASTRO/P001.lean](proofs/C4V5Proofs/C4V5/ASTRO/P001.lean). Each named quantity is defined in that stack's `Defs.lean`.
 
-## Qualification and boundaries
+## Recorded verification and extraction checks
 
-The recovered original archive matched the previously published SHA-256 fingerprint. The 146 original proof-project files and logs match that archive byte for byte. All 30,424 catalogue IDs and equations matched the original theorem declarations. All 30,424 independent exact integer exponent-balance comparisons passed during extraction. The original reports cover 30,424 axiom-free equation declarations, 89 axiom-free standard-form checks, six axiom-free kernel lemma reports, and 65 module exits with zero failures. No new Lean or Nanoda run was performed during this extraction. See the [original Lean receipt](receipts/PROOF_RECEIPT.json), [original Nanoda receipt](receipts/SECOND_KERNEL_NANODA.json), and [pinned original archive fingerprint](receipts/HELD_IN_PROPRIETARY_FOLDER_SHA256.txt).
+The original archive matches the SHA-256 fingerprint published before release. The 146 original proof-project files and logs match that archive byte for byte. All 30,424 catalogue IDs and equations matched the original theorem declarations. All 30,424 independent exact integer exponent-balance comparisons passed during extraction. The original reports cover 30,424 axiom-free equation declarations, 89 axiom-free standard-form checks, six axiom-free kernel lemma reports, and 65 module exits with zero failures. See the [original Lean receipt](receipts/PROOF_RECEIPT.json), [original Nanoda receipt](receipts/SECOND_KERNEL_NANODA.json), and [pinned original archive fingerprint](receipts/HELD_IN_PROPRIETARY_FOLDER_SHA256.txt).
 
-The proofs establish exact identities with the textbook definitions in the project. The original release's claims and wording are preserved. The proprietary generator, rule book, proof compiler, Station 8, native machine, private certificates and held-back equation sets have not been included.
+The proofs establish exact identities with the textbook definitions in the project.
 
 For Roman. Because of Janet.

@@ -270,12 +270,6 @@
   "holding": 30424,
   "held_for_later_release": true
  },
- "sum_stamp": {
-  "stamped": 4,
-  "laws": 4,
-  "lies_refused": 13,
-  "lies": 13
- },
  "proofs": {
   "modules": 65,
   "module_failures": 0,
@@ -296,7 +290,7 @@
   "first_full_build_of_the_pack": {
    "module_seconds_summed": 3242,
    "equations": 30567,
-   "note": "same proof kernel; the final rebuild shared the two cores with other jobs during its first modules"
+   "note": "same proof kernel"
   }
  },
  "second_kernel": {
@@ -312,12 +306,10 @@
   "export_secs": 5.0,
   "check_secs": 525.0
  },
- "station8": {
+ "cosmological_mechanism": {
   "equations_run": 30424,
   "produced": 30424,
   "verified": 30424,
-  "logged_steps": 522226,
-  "exact_multiplies": 2988747,
   "run_milliseconds": 6837,
   "results_sha256_private_file": "849840f7765fb16ec310e1558e90fc13f2b94964ab63fce6179d7ec6c8c85864",
   "planted_lies_coefficient_doubled": {
@@ -329,11 +321,6 @@
    "run": 30424,
    "refused": 30424,
    "results_sha256": "6950bf8fb2cfc832442a572d20a2f362fc63fd5d500e2406e5ba3c1033bae8aa"
-  },
-  "floating_point_coefficients": {
-   "run": 30424,
-   "refused": 1,
-   "note": "the one equation whose coefficient a 64-bit float cannot hold exactly (V5-ASTRO-02411) was refused; every other coefficient fits a float exactly"
   }
  },
  "ablations": {
@@ -356,11 +343,10 @@
   "second_kernel_teeth": "nanoda, given a one-line proof that uses propositional extensionality, exits with: export file declares unpermitted axiom \"propext\""
  },
  "comparisons": {
-  "kept_V5_over_V4": "84944/4921 (about seventeen times)",
-  "batch_one_over_V4_keep": "30424/4921 (about six times)",
+  "kept_V5_over_V4": "84944/4921 (more than seventeen times)",
+  "batch_one_over_V4_keep": "30424/4921 (more than six times)",
   "batch_one_over_V4_pack": "30424/12541 (more than double)",
   "by_hand_hours_at_15_minutes_each": 7606,
-  "station8_equations_per_second": 4450,
-  "station8_steps_per_second": 76382
+  "mechanism_equations_per_second": 4450
  }
 }

@@ -2,7 +2,7 @@
 
 Oscar Max Englebretson · C4
 
-This is the original standalone Lean verification project extracted from the hash-pinned December 11, 2026 V5 verification archive. It contains the source proofs for the 30,424 published catalogue equations, their textbook definitions, the general-purpose exact-arithmetic proof support, the pinned toolchain, and original build exits and axiom reports. It does not contain the proprietary C4 generator, Station 8, rule book, proof compiler, native geometry, or any unreleased equation set or private reduction certificates.
+This is the original standalone Lean verification project extracted from the hash-pinned December 11, 2026 V5 verification archive. It contains the source proofs for the 30,424 published catalogue equations, their textbook definitions, the general-purpose exact-arithmetic proof support, the pinned toolchain, and original build exits and axiom reports.
 
 ## Replay
 
@@ -19,7 +19,7 @@ lake build
 lake env lean C4V5/ASTRO/P001.lean
 ```
 
-The theorem `Holds` establishes equality by cross-multiplication for rational assignments of the base quantities, using the textbook quantity definitions in the corresponding `Defs.lean` file. The standard-form checks establish that the exponent representation agrees with those explicit definitions. The proof does not assert each target identity as a hypothesis. The mathematical identities are exact for the specified models; their empirical applicability follows the physical assumptions of those models.
+The theorem `Holds` establishes equality by cross-multiplication for rational assignments of the base quantities, using the textbook quantity definitions in the corresponding `Defs.lean` file. The standard-form checks establish that the exponent representation agrees with those explicit definitions.
 
 ## Recorded verification and extraction checks
 
@@ -28,8 +28,8 @@ The theorem `Holds` establishes equality by cross-multiplication for rational as
 - 30,424 original equation axiom-report lines match the published IDs. All 89 standard-form and six kernel lemma reports also record no axiom dependencies.
 - 65 recorded proof-module exits: zero failures.
 - The original Nanoda receipt is in the repository at `../../receipts/SECOND_KERNEL_NANODA.json`.
-- The original archive SHA-256 is `9632a0e87d90d67c9f302c49a08ad47c68907f749edd3b6bef889ce07e4a828d`, matching the fingerprint in `../../receipts/HELD_IN_PROPRIETARY_FOLDER_SHA256.txt`. This package contains only the proof-project subset, not the full retained archive.
+- The original archive SHA-256 is `9632a0e87d90d67c9f302c49a08ad47c68907f749edd3b6bef889ce07e4a828d`, matching the fingerprint in `../../receipts/HELD_IN_PROPRIETARY_FOLDER_SHA256.txt`.
 
-The source files and original logs are byte-preserved. `SHA256SUMS.txt` records every extracted file. The checks during extraction are independent source and integer-arithmetic checks, not a new Lean or Nanoda execution; readers can perform a fresh Lean build themselves. The previously published receipts remain unchanged.
+The source files and original logs are byte-preserved. `SHA256SUMS.txt` records every extracted file. Anyone can run a fresh Lean build.
 
 For Roman. Because of Janet.

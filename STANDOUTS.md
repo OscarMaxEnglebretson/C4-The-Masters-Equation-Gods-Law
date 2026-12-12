@@ -6,9 +6,11 @@ The catalogue is ranked inside each stack by hidden readings removed (most first
 
 **1. Three plasma diagnostics are one number, with no constant left over.** V5-ASTRO-03936
 
-$$y_C\,\gamma_c=\tfrac{3}{2}\,\beta$$
+```math
+y_C\,\gamma_c=\tfrac{3}{2}\,\beta
+```
 
-These come from three different books:
+These come from three different branches:
 - the Compton y parameter of the cloud (Comptonization);
 - the Lorentz factor at which an electron radiates its energy away in one light-crossing of the cloud (synchrotron cooling);
 - the plasma beta (gas pressure over magnetic pressure: confinement).
@@ -17,13 +19,17 @@ The equation removes four hidden readings: field, mass, radius and temperature. 
 
 **2. The Jeans length runs through Dirac's large number.** V5-ASTRO-03937
 
-$$\lambda_J^{2}=8\pi^{2}\,\frac{e^{2}}{4\pi\varepsilon_0\,G\,m_e m_p}\;\frac{v_A^{2}}{c^{2}}\;r_g^{2}$$
+```math
+\lambda_J^{2}=8\pi^{2}\,\frac{e^{2}}{4\pi\varepsilon_0\,G\,m_e m_p}\;\frac{v_A^{2}}{c^{2}}\;r_g^{2}
+```
 
-The size at which gravity wins and a cloud collapses is exactly the Alfvén speed (magnetic waves) times the thermal electron gyroradius (orbits in the field). They are scaled by the electric-to-gravity strength ratio of the electron and proton. The equation removes four hidden readings.
+The size at which gravity wins and a cloud collapses is set exactly by the Alfvén speed (magnetic waves) over the speed of light, times the thermal electron gyroradius (orbits in the field), scaled by the electric-to-gravity strength ratio of the electron and proton. The equation removes four hidden readings.
 
 **3. The strong-field QED parameter from the Compton line and the light density.** V5-QED-00152
 
-$$\chi_e^{2}=8\pi\alpha\;\frac{E_x}{m_ec^{2}}\;n_\gamma\,\bar\lambda_C^{\,3}$$
+```math
+\chi_e^{2}=8\pi\alpha\;\frac{E_x}{m_ec^{2}}\;n_\gamma\,\bar\lambda_C^{\,3}
+```
 
 χ_e measures how hard a laser pulls on an electron hitting it head-on, compared with the field that tears electron pairs out of empty space. It follows from two numbers you measure:
 - the energy of the backscattered Compton line, in electron rest energies;
@@ -33,34 +39,43 @@ Beam energy, intensity and wavelength drop out.
 
 **4. Gravity, magnetism and cooling multiply to a constant of nature.** V5-ASTRO-10694
 
-$$g\,v_A^{2}\,\gamma_c=\frac{2\pi\,G\,m_e c^{2}}{\sigma_T}$$
+```math
+g\,v_A^{2}\,\gamma_c=\frac{2\pi\,G\,m_e c^{2}}{\sigma_T}
+```
 
-Surface gravity (from mass and radius), the Alfvén speed squared (from field and density) and the synchrotron cooling Lorentz factor (from field and size) come from three different books. Their product is the same for every magnetized, radiating hydrogen cloud. Mass, radius, field and density all drop out.
+Surface gravity (from mass and radius), the Alfvén speed squared (from field and density) and the synchrotron cooling Lorentz factor (from field and size) come from three different branches. Their product is the same for every magnetized, radiating hydrogen cloud. Mass, radius, field and density all drop out.
 
 **5. Seven hidden readings out at once.** V5-ASTRO-00001
 
-$$P_{\rm gas}\,P_{\rm IC}^{2}=\tfrac{4}{3}\,\sigma_T\,m_e^{2}c^{5}\;\beta\,P_{\rm syn}\,x_{\rm KN}^{2}\,n_\gamma^{2}$$
+```math
+P_{\rm gas}\,P_{\rm IC}^{2}=\tfrac{4}{3}\,\sigma_T\,m_e^{2}c^{5}\;\beta\,P_{\rm syn}\,x_{\rm KN}^{2}\,n_\gamma^{2}
+```
 
 It ties gas pressure, inverse-Compton power, plasma beta, synchrotron power, the Klein–Nishina parameter and the seed light density. Field, seed energy, mass, radius, temperature, seed density and Lorentz factor are all gone.
 
 **6. Exoplanets, seven gone.** V5-EXO-00001
 
-$$\pi\,K^{2}F_{\rm obs}\,t_p^{2}=4\,\theta_{\rm ast}^{2}\,P_{\rm int}$$
+```math
+\pi\,K^{2}F_{\rm obs}\,t_p^{2}=4\,\theta_{\rm ast}^{2}\,P_{\rm int}
+```
 
 It ties the radial-velocity amplitude, the observed flux, the planet crossing time, the astrometric wobble and the power the planet intercepts. No mass, radius, orbit, distance or temperature is needed.
 
 **7. Lensing, five gone.** V5-LENS-00001
 
-$$4\pi G\,R_E^{2}\,\Sigma_{\rm cr}=c^{2}\,t_E^{2}\,\mu_{\rm rel}^{2}\,D_{\Delta t}$$
+```math
+4\pi G\,R_E^{2}\,\Sigma_{\rm cr}=c^{2}\,t_E^{2}\,\mu_{\rm rel}^{2}\,D_{\Delta t}
+```
 
 **8. Tides, five gone.** V5-TIDE-00001
 
-$$9\,a_t^{2}\,r_H^{6}=20\,G\,a_{\rm sync}^{3}\,E_{\rm spin}$$
+```math
+9\,a_t^{2}\,r_H^{6}=20\,G\,a_{\rm sync}^{3}\,E_{\rm spin}
+```
 
 It ties tidal acceleration, Hill radius, synchronous orbit and spin energy.
 
 ## Top five of each stack
-
 
 ### ASTRO
 

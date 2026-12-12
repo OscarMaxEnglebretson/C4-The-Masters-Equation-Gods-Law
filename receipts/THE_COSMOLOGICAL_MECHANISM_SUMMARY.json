@@ -2,8 +2,6 @@
  "equations_run": 30424,
  "produced": 30424,
  "verified": 30424,
- "logged_steps": 522226,
- "exact_multiplies": 2988747,
  "run_milliseconds": 6837,
  "results_sha256_private_file": "849840f7765fb16ec310e1558e90fc13f2b94964ab63fce6179d7ec6c8c85864",
  "planted_lies_coefficient_doubled": {

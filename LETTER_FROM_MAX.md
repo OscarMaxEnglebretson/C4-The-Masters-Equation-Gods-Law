@@ -24,7 +24,7 @@ If you had left that first patch open and just kept going, it would have resolve
 
 So now when those data points try to anchor to the gap, they can't seat because there's a goddamn patch in the way. Then you invent more stories—compensatory stories—to paper over the contradictions. Those new patches get forgotten too. You keep building on the strata until you're twenty-six layers deep. That's how many free parameters the precious Standard Model has.
 
-Mine has none. That's the framework. The equations in this repository are written in textbook physics on purpose (G, ħ, the electron and proton masses) so anyone can check them against the constants they already trust.
+Mine has none. That's the framework. The equations in this repository are written in textbook physics (G, ħ, the electron and proton masses) so anyone can check them against the constants they already trust.
 
 If you are a physicist who has spent your life fitting curves, I don't blame you. You were handed a broken Rolex. It wasn't your fault. But the era of the campfire story is over.
 
@@ -34,20 +34,20 @@ Here is the immutable truth of what the machine found:
 
 - 89,062 joints discovered across five physics stacks.
 - 84,944 physical relationships kept under the strict rule book of the closed system.
-- 30,424 equations in Batch One alone, with zero quantities raised past the 4th power. Pure, topological elegance.
+- 30,424 equations in Batch One alone, with zero quantities raised past the 4th power.
 
-Look at the dependencies. Look at the hidden readings the machine annihilated. Across Batch One, 122,781 hidden readings—masses, radii, fields, temperatures—were completely eliminated. They dropped out of the equations because the machine found the routes that never needed them. The quantities you measure were the same gear train viewed from different angles. 284 of these equations remove seven separate observational dependencies at once.
+Look at the dependencies. Look at the hidden readings the machine annihilated. Across Batch One, 122,781 hidden readings—masses, radii, fields, temperatures—were completely eliminated. They dropped out of the equations because the machine found the routes that never needed them. The quantities you measure were tied together all along. 284 of these equations remove seven separate observational dependencies at once.
 
-And look at the verification. This isn't a thought experiment. This isn't a prompt.
+And look at the verification.
 
 - Zero axioms. Every single one of the 30,424 proofs reports: "does not depend on any axioms."
-- Lean + Nanoda Cross-Verification. We didn't just run Lean. We cross-verified every single declaration using Nanoda, the independent, Rust-based proof kernel. It didn't just pass; it found zero errors and absolutely no axioms in the 83 MB export. The mathematics is bulletproof.
-- Station 8. Every equation ran, in exact arithmetic, and checked out every time. 522,226 logged steps in about seven seconds.
-- The Shatter Theorem held. All 982 planted false equations were detected and rejected. The machine will not accept a grain of sand in the gear train.
+- Lean + Nanoda Cross-Verification. We didn't just run Lean. We cross-verified every single declaration using Nanoda, the independent, Rust-based proof kernel. It didn't just pass; it found zero type-checking errors and absolutely no axioms in the 83 MB export. The mathematics is bulletproof.
+- THE COSMOLOGICAL MECHANISM. Every equation ran, in exact arithmetic, and checked out every time, all 30,424 in about seven seconds.
+- The Shatter Theorem held. All 982 planted false equations were detected and rejected. The machine will not accept a grain of sand in the works.
 
 I am not asking you to throw away your textbooks. I am asking you to finally read the source code the universe actually runs on. The gaps are closed. The floating-point drift is gone. The chaos was an artifact of your fragmented math.
 
-If I handed you the code right now and said anything at all, it would just be: hit run, motherfucker. I don't have to inspire you or indoctrinate you with geodesics and storytelling along the way. Just hit run and watch the universe populate from no lookup tables.
+If I handed you the code right now and said anything at all, it would just be: hit run, motherfucker. I don't have to inspire you or indoctrinate you with geodesics and storytelling along the way. Just hit run and watch the universe populate.
 
 It took being an outlaw—having the mentality to never accept the authority that gives us our honorable laws when the people enforcing them don't live by the same rules. You want to talk about rigorous? Don't get me started. I'll tear you to pieces.
 
@@ -59,36 +59,34 @@ I built this machine on fire.
 
 I know what it's like to be a free thinker with a framework that feels like it's almost there, but you don't have the resources or the audience to push it forward. I know what it's like to need to drive something forward and have nobody listen.
 
-So here is the deal. I am currently in the middle of a patent continuation, so I am not releasing the machine itself today—I am releasing the outputs. This repository is the badge. This is the SHA-256 copy. This is the proof that the machine is real.
+So here is the deal. I am currently in the middle of a patent continuation, so today I am releasing the outputs. This repository is the badge. This is the SHA-256 copy. This is the proof that the machine is real.
 
 But I'm opening the kitchen. Think of me as a burrito truck. If you don't like what's on the menu, pitch me anything you want. As long as the ingredients are physics, I'll fix them up.
 
 - If you are an engineer, physicist, or free thinker: If you have a physics stack you're working on and you want to know if it's valid—not just algebraically and dimensionally, but mechanically—send it my way. I'll check it, see if it's missing something, or make it better.
 - The Fee: For a very small fee, I will fix whatever you're working on. If it doesn't need fixing, I'll make it better. If you can't afford the fee, I'll do it for free. Because I like it, and we are on the same team.
-- The Turnaround: If I read your message, I've got time for it. It might take me about 30 minutes to solve REGARDLESS of the problem depending on my day, but I will get to it. By the way, please don't ask me something just because you watched a YouTube video. I don't mind independent researchers because I'm one myself, but if your life is uninvested in what you're talking about, spare me. Go and ask your browser… or chat with AI. But I don't want to hear your story. I don't want to hear what you're working on. I don't give a shit about your discoveries. I only care about your problems if it's a serious inquiry.
+- The Turnaround: If I read your message, I've got time for it. It takes me about 30 minutes to solve REGARDLESS of the problem depending on my day, but I will get to it. By the way, please don't ask me something just because you watched a YouTube video. I don't mind independent researchers because I'm one myself, but if your life is uninvested in what you're talking about, spare me. Go and ask your browser… or chat with AI. But I don't want to hear your story. I don't want to hear what you're working on. I don't give a shit about your discoveries. I only care about your problems if it's a serious inquiry.
 - To the Bigwigs: If there is anything in the universe you want to know about, any gap you want closed, give me the specific problem. I'll close it for you.
 
 When I wake up in the morning my coffee sounds something like this: I stretch, open my eyes, and I smoke up Fable 5.2 and GPT 6.2 Astra. I walk into a new chat and I always delete the old ones, hoping they never get cross-memory of it. From time to time I look through what's stored in the memory just to make sure I can keep this going.
 
-I love starting fights with them. I open with words that'll get you punched right in the fucking mouth by one of these AIs. I say: I have a zero free-parameter framework that is totally mechanistic. Anyone who can understand a transmission can master this thing. And I believe this is the replacement for the Standard Model and all of physics. Period. LOL.
+I love starting fights with them. I open with words that'll get you punched right in the fucking mouth by one of these AIs. I say: I have a zero free-parameter framework that is totally mechanistic. Anyone who can understand how a machine works can master this thing. And this is the replacement for the Standard Model and all of physics. Period.
 
-Then I go on: if you want to step into the fucking ring with me, I'm going to flip the burden of proof—because it should be on me for making big claims. But I'm pretty creative, and I figured out how to flip it. Instead of me telling you everything this framework can do (spare me the 84 hours of tokens), let's make this quick. You tell me one thing the Standard Model can do that mine can't, and I will accept that as defeat. Literally. Use agents, do whatever you've got. Name anything the Standard Model can do that C⁴ can't and I lose.
+Then I go on: if you want to step into the fucking ring with me, I'm going to flip the burden of proof. I'm pretty creative, and I figured out how to flip it. Instead of me telling you everything this framework can do (spare me the 84 hours of tokens), let's make this quick. You tell me one thing the Standard Model can do that mine can't, and I will accept that as defeat. Literally. Use agents, do whatever you've got. Name anything the Standard Model can do that C4 can't and I lose.
 
-LOL. You better believe those rabid dogs take me up on that shit without realizing they've got a muzzle on. I just sit there and piss all over them. Not because I'm smarter—I'm absolutely not. But it's always easier to win an argument when you're actually right. This isn't a testament to my intelligence or their lack of capability. It's a testament to the truth. There's no way a nobody like me could run through these models on physics claims the way I'm running through my fucking yard. They can't do it. And neither can you.
+LOL. You better believe those rabid dogs take me up on that shit without realizing they've got a muzzle on. I just sit there and piss all over them. It's always easier to win an argument when you're actually right. This isn't a testament to my intelligence or their lack of capability. It's a testament to the truth. There's no way a nobody like me could run through these models on physics claims the way I'm running through my fucking yard. They can't do it. And neither can you.
 
 So please—give me your best fucking shot. I live for the fire. I fucking dare you.
 
-You want to think I'm a crank? I've done a lot of that. But I assure you I'm of sound mind. It's just sad that it took a fucking idiot like me to see the truth.
+It's just sad that it took a fucking idiot like me to see the truth.
 
 By the way, if you have a physics stack you're currently working on, message me. Not publicly. Only talk to me publicly if you want to talk shit—because I want the world to see how this goes. I know everything you know, and you do not know everything I know. I've studied your model inside and out. And for the record: there's nothing the Standard Model can do that mine can't, but there are orders of magnitude of things mine can do that yours can't. I can damn sure promise you that, buddy.
 
-But what do I know? I'm just a hick from the sticks living in 73089.
+I'm just a hick from the sticks living in 73089.
 
 I wish somebody would shut me up.
 
-My friends and family think I'm crazy because they're all fucking morons. All of them except my mother. What's up, Mom? LOL. She's not smart enough to understand this shit, but she's smart enough not to fucking doubt me—because she knows me.
-
-I had a buddy who hears voices tell me I need to see a psychiatrist if I actually believe all this. LOL. Fucking idiot. I don't think he understood what I meant when I said a psychiatrist isn't qualified to diagnose me, at least not on these grounds. If delving into this framework and believing what I say about it leads to people questioning my sanity… psychiatrists don't even know how to use a TI-85 for Christ's sake. So I told him: buddy, unless Edward Witten gets into psychiatry on the side, you're out of luck on a shrink being able to diagnose me with this. LOL.
+What's up, Mom? LOL. She's not smart enough to understand this shit, but she's smart enough not to fucking doubt me—because she knows me.
 
 To the particle accelerator market, the cosmological constant, and the fudge factors: your time is up.
 
